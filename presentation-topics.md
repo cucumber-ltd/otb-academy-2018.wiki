@@ -1,6 +1,6 @@
-1. What is bundler and how do we use it?
-2. Inheritance vs Composition, with examples in Ruby
-3. Git - rebase vs merge and when to use them
-4. Ruby modules and `include`, `extend`, `prepend`
-5. Ruby's Enumerable and Enumerators
-6. Ruby's blocks, procs and lambdas
+1. What is bundler and how do we use it? - "simon", "ramsey"
+2. Inheritance vs Composition, with examples in Ruby - "kirstie", "zuha"
+3. Git - rebase vs merge and when to use them - "fraser", "paul"
+4. Ruby modules and `include`, `extend`, `prepend` - "harrison", "liz"
+5. Ruby's Enumerable and Enumerators - "ian", "chris"
+6. Ruby's blocks, procs and lambdas - "richika", "josh"
