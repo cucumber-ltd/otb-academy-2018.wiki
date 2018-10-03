@@ -1,5 +1,5 @@
-1. Write a 10-minute presentation with your partner on your [[selected topic|presentation topics]]
-  1. Doesn't need to be a "powerpoint" presentation, but do expect to see some good examples - running code is a good example!
+* Write a 10-minute presentation with your partner on your [[selected topic|presentation topics]]
+  * Doesn't need to be a "powerpoint" presentation, but do expect to see some good examples - running code is a good example!
 2. Use RSpec to test drive the [[number words kata|number-words]] for your self or with a pair if you'd prefer
   1. Create a new branch based from `master`
   1. Work in a `number_words` directory
