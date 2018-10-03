@@ -1,6 +1,6 @@
 1. Write a 10-minute presentation with your partner on your [[selected topic|presentation topics]]
   * Doesn't need to be a "powerpoint" presentation, but do expect to see some good examples - running code is a good example!
-2. Use RSpec to test drive the [[number words kata|number-words]] for your self
+2. Use RSpec to test drive the [[number words kata|number-words]] for your self or with a pair if you'd prefer
   * Create a new branch based from `master`
   * Work in a `number_words` directory
   * use `bundler init` and `rspec --init`
@@ -22,7 +22,7 @@
     * spec/scope_spec.rb
     * spec/to_str_spec.rb
 4. (Optional) Download and work through [Git It](https://github.com/jlord/git-it-electron)
-5. (Optional) Use RSpec to test drive the [[Harry Potter kata|harry-potter]]
+5. (Optional) Use RSpec to test drive the [[Harry Potter kata|harry-potter]] with a pair
   * Create a new branch based from `master`
   * Work in a `number_words` directory
   * use `bundler init` and `rspec --init`
