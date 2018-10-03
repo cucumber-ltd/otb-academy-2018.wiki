@@ -10,12 +10,16 @@
   * Send me a pull request for your solution and ask another academy member to code review
 3. Complete the remaining exercises (note: you can run each file individually using `bundle exec rspec <filename>`)
   - Work through them in the following order:
-    * spec/modules_spec.rb
-    * spec/dice_project_spec.rb
-    * spec/scope_spec.rb
+    * spec/scoring_project_spec.rb
     * spec/class_methods_spec.rb
+    * spec/classes_spec.rb
+    * spec/dice_project_spec.rb
+    * spec/inheritance_spec.rb
     * spec/message_passing_spec.rb
+    * spec/modules_spec.rb
+    * spec/open_classes_spec.rb
     * spec/proxy_object_project_spec.rb
+    * spec/scope_spec.rb
     * spec/to_str_spec.rb
 4. (Optional) Download and work through [Git It](https://github.com/jlord/git-it-electron)
 5. (Optional) Use RSpec to test drive the [[Harry Potter kata|harry-potter]]
