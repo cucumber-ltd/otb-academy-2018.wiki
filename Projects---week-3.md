@@ -21,4 +21,27 @@ What are you going to build? That's very much up to you, coming up with somethin
    * The 30% of all seats rule still applies
   * We need admin pages to create routes and add specific trains
   * We need booking pages for customers to book their seats
+
+***
+
+### Project Teams
+
+* Pink
+  * Ramsey
+  * Zuha
+  * Simon
+* Yellow
+  * Chris
+  * Richika
+  * Harrison
+* Green
+  * Josh
+  * Ian
+  * Liz
+* Blue
+  * Kirstie
+  * Paul
+  * Frazer
+
+
   
